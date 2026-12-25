@@ -52,7 +52,7 @@ export function SiteHeader() {
         <nav
           aria-label="منوی اصلی"
           className={cn(
-            'w-full touch-pan-x overflow-x-auto overscroll-x-contain rounded-2xl border px-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:w-auto lg:overflow-visible lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0',
+            'w-full touch-pan-x overflow-x-auto overscroll-x-contain rounded-2xl border px-1 py-[10px] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:w-auto lg:overflow-visible lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0',
             scrolled
               ? 'border-border bg-card/90 shadow-lg shadow-primary/5 backdrop-blur-xl lg:shadow-none lg:backdrop-blur-none'
               : 'border-border/60 bg-card/80 backdrop-blur-md lg:backdrop-blur-none',

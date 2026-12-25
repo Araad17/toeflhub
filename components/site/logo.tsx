@@ -16,14 +16,16 @@ export function Logo({
 			className={cn("flex items-center gap-3", className)}
 			aria-label={`${site.name} - صفحه اصلی`}
 		>
-			<Image
-				src="/images/toefl-hub-logo.png"
-				alt=""
-				width={837}
-				height={768}
-				priority
-				className="h-[52px] w-[56px] shrink-0 object-contain"
-			/>
+			<span className="size-[52px] shrink-0 overflow-hidden rounded-full">
+				<Image
+					src="/images/toefl-hub-logo.png"
+					alt=""
+					width={837}
+					height={768}
+					priority
+					className="h-full w-full scale-[1.14] object-cover"
+				/>
+			</span>
 			<span className="flex flex-col leading-tight">
 				<span
 					className={cn(

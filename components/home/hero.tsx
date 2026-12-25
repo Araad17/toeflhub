@@ -16,7 +16,7 @@ export function Hero() {
 	});
 
 	return (
-		<section className="relative overflow-hidden pt-28 pb-16 md:pt-36 md:pb-24">
+		<section className="relative overflow-hidden pt-[153px] pb-16 md:pt-[157px] md:pb-24 lg:pt-36">
 			<div className="mx-auto grid max-w-7xl items-center gap-12 px-5 md:px-8 lg:grid-cols-2 lg:gap-16">
 				<div className="flex flex-col gap-7">
 					<motion.div {...up(0)}>
